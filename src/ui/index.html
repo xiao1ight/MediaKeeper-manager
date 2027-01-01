@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: https: media:; media-src media:">
+<title>MediaKeeper</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <h1>MediaKeeper</h1>
+  <button data-page="download">下载</button>
+  <button data-page="tasks">任务<b id="badge" hidden></b></button>
+  <button data-page="creators">博主</button>
+  <button data-page="library">本地库</button>
+  <button data-page="accounts">账号</button>
+  <button data-page="settings">设置</button>
+</nav>
+<main>
+  <section id="download" hidden>
+    <header><h2>下载</h2><p>粘贴博主主页、作品或 B站动态链接，可以一次放多条，三个平台混着放也行。</p></header>
+    <div class="paste"><textarea id="links" rows="3" placeholder="粘贴链接或 App 里复制的分享文字" aria-label="链接"></textarea>
+      <div><button id="read" class="main">读取作品</button><button id="stop" hidden>停止读取</button></div></div>
+    <p id="readMsg" class="msg" role="status"></p>
+    <div id="groups"></div>
+    <div id="bar" hidden><span id="picked"></span><button id="go" class="main">下载选中的作品</button></div>
+  </section>
+  <section id="tasks" hidden>
+    <header class="row"><div><h2>任务</h2><p id="taskSum"></p></div><div><button id="clear">清空等待</button><button id="pause" class="main">暂停</button></div></header>
+    <p id="taskNote" class="note" hidden></p>
+    <div id="taskList"></div>
+  </section>
+  <section id="creators" hidden>
+    <div id="creatorHome">
+    <header class="row"><div><h2>博主</h2><p>点博主可以进去挑作品下载。“检查更新”只下新发布的；“查缺补漏”会对比全部作品，把没下过的补上。</p></div><div><button id="checkAll" class="main">全部检查更新</button></div></header>
+    <div id="creatorList"></div>
+    </div>
+    <div id="creatorPage" hidden>
+      <button id="creatorBack">‹ 全部博主</button>
+      <div id="creatorHero"></div>
+      <div id="creatorTabs" class="row"></div>
+      <div id="creatorWorks"></div>
+      <div id="creatorBar" hidden><span id="creatorPicked"></span><button id="creatorGo" class="main">下载选中的</button></div>
+    </div>
+  </section>
+  <section id="library" hidden>
+    <header class="row"><div><h2>本地库</h2><p id="libSum">正在读取…</p></div><div><button id="refreshStats" title="重新读取点赞等数据，并给旧图集补上 BGM，不会下载新作品">更新数据和 BGM</button><button id="addFolder">添加文件夹</button><button id="rescan">刷新</button></div></header>
+    <div class="filters" id="libFilters"></div>
+    <div class="grid wall" id="wall"></div>
+    <div id="more"></div>
+  </section>
+  <section id="accounts" hidden>
+    <header><h2>账号</h2><p>用手机 App 扫码登录，登录状态只保存在这台电脑上。</p></header>
+    <div id="cards"></div>
+  </section>
+  <section id="settings" hidden>
+    <header><h2>设置</h2><p>改动会自动保存。位置、命名和画质只影响之后的下载。</p></header>
+    <div id="form"></div>
+  </section>
+</main>
+<div id="viewer" hidden role="dialog" aria-modal="true" aria-label="预览">
+  <div id="stage"></div>
+  <aside id="info"></aside>
+</div>
+<div id="toast" role="status" hidden></div>
+<script src="common.js"></script>
+<script src="accounts.js"></script>
+<script src="download.js"></script>
+<script src="tasks.js"></script>
+<script src="creators.js"></script>
+<script src="library.js"></script>
+<script src="settings.js"></script>
+</body>
+</html>
