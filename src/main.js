@@ -19,7 +19,7 @@ app.setPath('userData', process.env.MEDIAKEEPER_DATA || dataFolder())
 app.setName('MediaKeeper')
 
 const page = path.join(__dirname, 'ui', 'index.html')
-const HOME = 'https://github.com/xiao1ight/MediaKeeper'
+const HOME = 'https://github.com/xiao1ight/MediaKeeper-manager'
 let window
 
 function start () {

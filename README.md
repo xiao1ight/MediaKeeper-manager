@@ -1,8 +1,8 @@
 <p align="center"><img src="docs/icon.png" width="96" alt=""></p>
 
-# MediaKeeper
+# MediaKeeper：B站、抖音、小红书批量下载工具
 
-**B站、抖音、小红书的批量下载和本地预览工具。** Windows 桌面软件，扫码登录，不用命令行，也不用手动复制 Cookie。
+**哔哩哔哩（bilibili）、抖音（douyin）、小红书（xiaohongshu）的视频和图片批量下载、本地预览工具。** Windows 桌面软件，扫码登录，不用命令行，也不用手动复制 Cookie。
 
 | 本地库 | B站动态 |
 | :---: | :---: |
@@ -12,7 +12,7 @@
 
 ## 下载使用
 
-1. 从 [Releases](https://github.com/xiao1ight/MediaKeeper/releases) 下载 `MediaKeeper-<版本>-win-x64.zip`，**完整解压**到一个能写入的文件夹。
+1. 从 [Releases](https://github.com/xiao1ight/MediaKeeper-manager/releases) 下载 `MediaKeeper-<版本>-win-x64.zip`，**完整解压**到一个能写入的文件夹。
 2. 双击 `MediaKeeper.exe`。程序没有签名，Windows 可能弹出“已保护你的电脑”，点“更多信息 → 仍要运行”。
 3. 在“账号”页用手机 App 扫码登录，再到“下载”页粘贴链接。
 
